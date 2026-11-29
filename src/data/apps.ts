@@ -280,6 +280,30 @@ export const apps: App[] = [
     category: "SecurityApplication",
     keywords: ["network monitor", "connection map", "tracker detector"],
   },
+  {
+    slug: "pixacast",
+    name: "PixaCast",
+    platform: "Windows",
+    url: null,
+    repo: "kyameinsahilwho/pixaos",
+    download: "https://github.com/kyameinsahilwho/pixaos/releases/latest",
+    note: "Needs the PixaOS launcher on the projector, which has the receiver. Tested on one PixaPlay 72 Plus and an Intel Iris Xe laptop.",
+    tagline: "Cast your Windows screen to a projector in clean 720p",
+    description:
+      "Casts your Windows screen and sound to a Zebronics PixaPlay projector running the PixaOS receiver. The GPU captures the screen and Intel Quick Sync encodes it, so the sender uses about 10% of one CPU core, and the projector decodes it in hardware at 30 fps. It casts over the laptop's own Mobile Hotspot, which keeps sharing your Wi-Fi, so the laptop stays online.",
+    features: [
+      "GPU capture, Quick Sync H.264",
+      "Screen and sound together",
+      "Finds the projector by itself",
+      "Live fps, buffer and ping stats",
+    ],
+    stack: ["Rust", "Tauri v2", "Windows.Graphics.Capture", "Media Foundation / Quick Sync", "WASAPI"],
+    accent: "#1b4fc4",
+    icon: "/icons/pixacast.svg",
+    iconFull: true,
+    category: "MultimediaApplication",
+    keywords: ["cast screen to projector", "windows screen mirroring", "miracast alternative"],
+  },
 
   // ---------------------------------------------------- Chrome extensions
   {
